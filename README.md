@@ -51,12 +51,12 @@ Training completed: Nov 2, 2026
 
 November 16, 2026 · Product Pitch with Generative AI in Adobe Express
 
-Pitch to Renee Castillo, Director of Card Operations at Bear Down Bank: approve a two week first phase to validate a targeted 211card early replacement batch and prepare the final replacement plan.
+Pitch to Renee Castillo, Director of Card Operations at Bear Down Bank: approve a two week first phase to validate a targeted 211 card early replacement batch and prepare the final replacement plan.
 
 [Pitch deck (PDF)](https://github.com/carlosutrillaa/mis561-portfolio/blob/main/adobe/utrilla-product-pitch.pdf) · [Adobe Express](https://new.express.adobe.com/id/urn:aaid:sc:VA6C2:5ab3e592-c6e1-5391-b0ea-85df909fd6cf?accept=true&invite=true&promoid=Z2G1FQKR&mv=other)
 
 Toughest objection: “Why not replace every non-contactless card now?” Slide 5 answers it: 1,253 cards are already due within six months, and 229 within seven to twelve months. Keeping those cards on schedule focuses early replacement on the 211 cards facing waits longer than a year.
 
-AI use: OpenAI ChatGPT assisted with wording. November 16, 2026.
+AI use: OpenAI ChatGPT assisted with wording and grammar. November 16, 2026.
 Training completed: November 16, 2026.
 
