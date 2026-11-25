@@ -60,3 +60,14 @@ Toughest objection: “Why not replace every non-contactless card now?” Slide 
 AI use: OpenAI ChatGPT assisted with wording and grammar. November 16, 2026.
 Training completed: November 16, 2026.
 
+
+November 24, 2026 · Brand Standard Application in Tableau
+
+I rebranded an IMDb movie dashboard and built a brief for Dana Ruiz, VP of Advertising Sales. Which two or three genres should she lead with in next year’s ad pitch based on average IMDb votes per movie?
+
+[Tableau](https://public.tableau.com:9443/views/Utrilla_flex12/DataMoviesIMDBDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+I would complete my dashboard before formatting anything. Switching colors halfway through meant redoing every text color, and wasting time.
+
+AI use: OpenAI ChatGPT assisted with wording and grammar. November 24, 2026.
+
