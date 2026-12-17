@@ -97,7 +97,7 @@ Completed training in data storytelling and product pitching with generative AI.
 
 Developed an understanding of how to use AI effectively and responsibly.
 
-AI_certificate.pdf
+[AI_certificate.pdf](https://github.com/carlosutrillaa/mis561-portfolio/blob/8c3db653b280ab3bc6a0b3fd48a3c6beceb704a8/AI_certificate.pdf)
 
 ---
 
