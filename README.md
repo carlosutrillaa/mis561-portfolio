@@ -97,7 +97,7 @@ Completed training in data storytelling and product pitching with generative AI.
 
 Developed an understanding of how to use AI effectively and responsibly.
 
-[View AI Certificate and Related Work](./ai)
+AI_certificate.pdf
 
 ---
 
