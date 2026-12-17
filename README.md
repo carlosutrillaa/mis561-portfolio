@@ -85,8 +85,6 @@ Developed a business pitch recommending a two-week first phase to validate the t
 
 Developed skills in data preparation, DAX calculations, interactive reporting, and data visualization using Power BI.
 
-[View Power BI Certificates](./power-bi)
-
 [View Power BI Training Story](https://public.tableau.com/views/PowerBI_17906597024290/PowerBIStory)
 
 ### Adobe Express
