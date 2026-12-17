@@ -3,7 +3,7 @@
 
 ## About Me
 
-I am a Business Analytics graduate student at the University of Arizona with a background in Computer Science and Business Administration. I am interested in pursuing a career in business analytics and business intelligence, using data to solve business problems and support strategic decision-making.
+I am a Business Analytics graduate student at the University of Arizona with a background in Computer Science and Business Administration. I am interested in pursuing a career in business analytics and business intelligence, using data to solve business problems and support strategic decision making solutions.
 
 **Technical Skills:** Python, SQL, R, Excel, Tableau, Power BI, and Adobe Express.
 
